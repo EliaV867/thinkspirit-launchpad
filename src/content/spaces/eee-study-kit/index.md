@@ -5,9 +5,10 @@ tagline: "把零散想法记下来、连成关系网、随时按线索找到它�
 stage: idea
 tags: [Node.js, TypeScript]
 accent: lime
-updated: "2026-10-12"
+updated: "2026-12-17"
 example: false
 cover: ./sketch.svg
+repo: https://github.com/EliaV867/inspiration-connector
 ---
 
 ## 我想解决什么问题
@@ -17,7 +18,7 @@ cover: ./sketch.svg
 ## 首版只做这些
 
 - 记录文字想法，且可添加标签
-- 建立连接：选中两条或多条想法，点击连接，可输入关系关键字
+- 建立连接：选中两条或多条想法，点击连接，可输入关系关键字。可以搜索标签/关键字进行查询。
 - 暂时不做多人协作、复杂可视化，避免项目越做越大。
 
 ## 一条完整的使用路径
@@ -43,4 +44,4 @@ cover: ./sketch.svg
 - [ ] 画出主要页面。
 - [ ] 跑通一个 API。
 
-我希望大家帮我看看：此项目是否可行。
+我希望大家帮我看看：让ai跑了一个基本的框架。还没有深入理解，期末周ddl全部涌过来了TAT
